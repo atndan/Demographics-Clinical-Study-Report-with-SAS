@@ -1,0 +1,55 @@
+                                                       Table 1.1                   04:42 Tuesday, December 1, 2026     1
+                              Demographic and Baseline Characteristics by Treatment Group
+                                                 Randomized Population
+
+                                                              Placebo                         Active Treatment
+                                                               (N=15)                          (N=15)
+          Age (years)
+          N                                                   15                              15
+          MEAN                                                45.9                            41.7
+          STD                                                 21.00                           19.60
+          MIN                                                 18.0                            17.3
+          MAX                                                 79.3                            73.9
+          Age Groups
+          <= 18 ye                                            1 (6.7%)                        1 (6.7%)
+          18 to 65                                            10 (66.7%)                      11 (73.3%)
+          > 65 yea                                            4 (26.7%)                       3 (20.0%)
+          Gender
+          Male                                                10 (66.7%)                      9 (60.0%)
+          Female                                              5 (33.3%)                       6 (40.0%)
+          Race
+          Asian                                               3 (20.0%)                       2 (13.3%)
+          Black                                               3 (20.0%)                       2 (13.3%)
+          Hispanic                                            2 (13.3%)                       6 (40.0%)
+          White                                               4 (26.7%)                       3 (20.0%)
+          Other                                               3 (20.0%)                       2 (13.3%)
+
+                Note: Percentages are based on the number of non-missing values in each treatment group.
+
+                                                       Table 1.1                   04:42 Tuesday, December 1, 2026     2
+                              Demographic and Baseline Characteristics by Treatment Group
+                                                 Randomized Population
+
+                                                      All Patients
+                                                       (N=30)
+
+                                                      30
+                                                      43.8
+                                                      20.07
+                                                      17.3
+                                                      79.3
+
+                                                      2 (6.7%)
+                                                      21 (70.0%)
+                                                      7 (23.3%)
+
+                                                      19 (63.3%)
+                                                      11 (36.7%)
+
+                                                      5 (16.7%)
+                                                      5 (16.7%)
+                                                      8 (26.7%)
+                                                      7 (23.3%)
+                                                      5 (16.7%)
+
+                Note: Percentages are based on the number of non-missing values in each treatment group.

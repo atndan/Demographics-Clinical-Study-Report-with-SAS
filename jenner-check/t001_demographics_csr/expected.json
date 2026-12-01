@@ -1,0 +1,23 @@
+{
+  "_captured_at": "2026-12-01T04:43:04.741155Z",
+  "_captured_run_id": "r_353082a0a59f4e4183bbf04e678c83c0",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: The data set WORK.DEMOG has 30 observations and 8 variables.",
+    "NOTE: The data set WORK.ALLSTATS has 45 observations and 5 variables.",
+    "NOTE: The data set WORK.FINAL has 19 observations and 7 variables.",
+    "NOTE: There were 19 observations read from the data set WORK.FINAL."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": [
+      "Multiple lengths were specified for the variable stat by input data set(s). This can cause truncation of data.",
+      "Multiple lengths were specified for the variable value by input data set(s). This can cause truncation of data."
+    ]
+  }
+}

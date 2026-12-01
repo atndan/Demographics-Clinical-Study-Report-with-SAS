@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_demographics_csr",
+  "source_file": "finalproject.sas",
+  "source_blob_sha": "ec7b1e4a2a07ed474f0d40e7655551d2c74e3f2b",
+  "source_commit": "8f3d97fa550403b2182392b1f0af26173f36eb3d",
+  "notes": "Demographics table 1.1 report; PROC IMPORT of projectdemog.xlsx replaced by a 30-row inline datalines mock with the same columns; all analysis steps unchanged."
+}
